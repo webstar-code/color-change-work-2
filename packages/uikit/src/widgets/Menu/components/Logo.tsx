@@ -57,6 +57,15 @@ const LogoText = styled(Text)`
   }
 `;
 
+const LogoTextLink = styled.a`
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  &:hover {
+    opacity: 0.8;
+  }
+`;
+
 const Logo: React.FC<Props> = ({ isDark, href }) => {
   const { linkComponent } = useContext(MenuContext);
   const isAbsoluteUrl = href.startsWith("http");
@@ -70,15 +79,17 @@ const Logo: React.FC<Props> = ({ isDark, href }) => {
   return (
     <Flex alignItems="center">
       {isAbsoluteUrl ? (
-        <StyledLink as="a" href={href} aria-label="Punkswap home page">
+        <StyledLink as="a" href={href} aria-label="Luminex Defi Finance home page">
           {innerLogo}
         </StyledLink>
       ) : (
-        <StyledLink href={href} as={linkComponent} aria-label="Punkswap home page">
+        <StyledLink href={href} as={linkComponent} aria-label="Luminex Defi Finance home page">
           {innerLogo}
         </StyledLink>
       )}
-      <LogoText>Luminex Defi Finance</LogoText>
+      <LogoTextLink href="https://luminexdefifinance.com" target="_blank" rel="noopener noreferrer">
+        <LogoText>Luminex Defi Finance</LogoText>
+      </LogoTextLink>
     </Flex>
   );
 };

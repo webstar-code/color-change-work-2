@@ -26,7 +26,7 @@ const PriceLink = styled.a`
 
 const CakePrice: React.FC<Props> = ({ cakePriceUsd, color = "textSubtle", showSkeleton = true }) => {
   return cakePriceUsd ? (
-    <PriceLink href="#sec" target="_blank">
+    <PriceLink href="https://www.dextools.io/app/en/bnb/pair-explorer/0x445a0e887e892f88b55886331cdc310ea4c8fb1d?t=1766068035226" target="_blank" rel="noopener noreferrer">
       <LogoRound width="24px" mr="8px" />
       <Text color={color} bold>{`$${new Intl.NumberFormat("en-US", { maximumSignificantDigits: 4 }).format(Number(cakePriceUsd))}`}</Text>
     </PriceLink>

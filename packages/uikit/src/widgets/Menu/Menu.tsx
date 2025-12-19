@@ -130,7 +130,7 @@ const Menu: React.FC<NavProps> = ({
           <StyledNav>
             <Flex>
               {/* <Logo isDark={isDark} href={homeLink?.href ?? "/swap"} /> */}
-              <Logo isDark={isDark} href="/" />
+              <Logo isDark={isDark} href="https://luminexdefifinance.com" />
               {!isMobile && <MenuItems items={links} activeItem={activeItem} activeSubItem={activeSubItem} ml="24px" />}
             </Flex>
             <Flex alignItems="center" height="100%">
