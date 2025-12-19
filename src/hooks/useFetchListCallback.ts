@@ -1,5 +1,5 @@
 import { nanoid } from '@reduxjs/toolkit'
-import { TokenList } from '@uniswap/token-lists'
+// import { TokenList } from '@uniswap/token-lists'
 import { useCallback } from 'react'
 import { useAppDispatch } from '../state'
 import { fetchTokenList } from '../state/lists/actions'

@@ -3,6 +3,7 @@ import styled, { keyframes } from "styled-components";
 import Flex from "../../../components/Box/Flex";
 import { LogoIcon, LogoWithTextIcon } from "../../../components/Svg";
 import { MenuContext } from "../context";
+import Text from "../../../components/Text/Text";
 
 interface Props {
   isDark: boolean;
@@ -17,6 +18,7 @@ const blink = keyframes`
 const StyledLink = styled("a")`
   display: flex;
   align-items: center;
+  flex-shrink: 0;
   .mobile-icon {
     width: 32px;
     ${({ theme }) => theme.mediaQueries.nav} {
@@ -24,7 +26,7 @@ const StyledLink = styled("a")`
     }
   }
   .desktop-icon {
-    width: 160px;
+    width: 120px;
     display: none;
     ${({ theme }) => theme.mediaQueries.nav} {
       display: block;
@@ -43,6 +45,18 @@ const StyledLink = styled("a")`
   }
 `;
 
+const LogoText = styled(Text)`
+  font-weight: 600;
+  font-size: 18px;
+  margin-left: -64px;
+  color: ${({ theme }) => theme.colors.text};
+  display: none;
+  white-space: nowrap;
+  ${({ theme }) => theme.mediaQueries.nav} {
+    display: block;
+  }
+`;
+
 const Logo: React.FC<Props> = ({ isDark, href }) => {
   const { linkComponent } = useContext(MenuContext);
   const isAbsoluteUrl = href.startsWith("http");
@@ -54,7 +68,7 @@ const Logo: React.FC<Props> = ({ isDark, href }) => {
   );
 
   return (
-    <Flex>
+    <Flex alignItems="center">
       {isAbsoluteUrl ? (
         <StyledLink as="a" href={href} aria-label="Punkswap home page">
           {innerLogo}
@@ -64,6 +78,7 @@ const Logo: React.FC<Props> = ({ isDark, href }) => {
           {innerLogo}
         </StyledLink>
       )}
+      <LogoText>Luminex Defi Finance</LogoText>
     </Flex>
   );
 };

@@ -1,5 +1,5 @@
 import { useMemo } from 'react'
-import { TokenInfo } from '@uniswap/token-lists'
+// import { TokenInfo } from '@uniswap/token-lists'
 import { Token } from '@pancakeswap/sdk'
 import { isAddress } from '../../utils'
 

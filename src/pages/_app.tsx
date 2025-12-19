@@ -56,7 +56,7 @@ function MyApp(props: AppProps) {
           content="width=device-width, initial-scale=1, maximum-scale=5, minimum-scale=1, viewport-fit=cover"
         />
         <meta name="description" content="Swap, earn, and build on the leading decentralized crypto trading platform." />
-        <meta name="theme-color" content="#f1b90a" />
+        <meta name="theme-color" content="#00E676" />
         <meta name="twitter:description" content="Swap, earn, and build on the leading decentralized crypto trading platform." />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Luminex Defi Finance - Swap, earn, and build on the leading decentralized crypto trading platform." />

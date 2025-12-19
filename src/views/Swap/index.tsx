@@ -390,11 +390,11 @@ export default function Swap() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pb-[60px]">
       <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-600/20 via-purple-600/20 to-indigo-600/20 dark:from-blue-500/30 dark:via-purple-500/30 dark:to-indigo-500/30"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-[#1a1f2e]/40 via-[#0a0e1a]/40 to-[#0f1419]/40 dark:from-[#00FF88]/30 dark:via-[#00E676]/30 dark:to-[#00A896]/30"></div>
         <div className="absolute top-0 left-0 w-full h-full">
-          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gradient-to-br from-blue-400/30 to-cyan-400/30 rounded-full blur-3xl animate-pulse"></div>
-          <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-gradient-to-br from-purple-400/30 to-pink-400/30 rounded-full blur-3xl animate-pulse delay-1000"></div>
-          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-br from-indigo-400/20 to-blue-400/20 rounded-full blur-3xl animate-pulse delay-2000"></div>
+          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gradient-to-br from-[#1a1f2e]/30 to-[#0a0e1a]/30 dark:from-[#00FF88]/30 dark:to-[#00E676]/30 rounded-full blur-3xl animate-pulse"></div>
+          <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-gradient-to-br from-[#0a0e1a]/30 to-[#0f1419]/30 dark:from-[#00E676]/30 dark:to-[#00A896]/30 rounded-full blur-3xl animate-pulse delay-1000"></div>
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-br from-[#0f1419]/20 to-[#1a1f2e]/20 dark:from-[#00A896]/20 dark:to-[#008080]/20 rounded-full blur-3xl animate-pulse delay-2000"></div>
         </div>
       </div>
       <Page removePadding={isChartExpanded} hideFooterOnDesktop={isChartExpanded}>

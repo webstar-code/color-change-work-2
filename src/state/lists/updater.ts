@@ -1,6 +1,6 @@
 import { useRouter } from 'next/router'
 import { useAllLists } from 'state/lists/hooks'
-import { getVersionUpgrade, VersionUpgrade } from '@uniswap/token-lists'
+// import { getVersionUpgrade, VersionUpgrade } from '@uniswap/token-lists'
 import { useCallback, useEffect, useMemo } from 'react'
 import { UNSUPPORTED_LIST_URLS } from 'config/constants/lists'
 import { useEthersSigner } from 'hooks/useEthersProvider'

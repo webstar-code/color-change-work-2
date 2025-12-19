@@ -133,17 +133,17 @@ const Home: React.FC = () => {
       <div className="w-full bg-background text-foreground overflow-hidden">
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden pb-[60px]">
           <div className="absolute inset-0 z-0">
-            <div className="absolute inset-0 bg-gradient-to-br from-blue-600/20 via-purple-600/20 to-indigo-600/20 dark:from-blue-500/30 dark:via-purple-500/30 dark:to-indigo-500/30"></div>
+            <div className="absolute inset-0 bg-gradient-to-br from-[#00FF88]/20 via-[#00E676]/20 to-[#00A896]/20 dark:from-[#00FF88]/30 dark:via-[#00E676]/30 dark:to-[#00A896]/30"></div>
             <div className="absolute top-0 left-0 w-full h-full">
-              <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gradient-to-br from-blue-400/30 to-cyan-400/30 rounded-full blur-3xl animate-pulse"></div>
-              <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-gradient-to-br from-purple-400/30 to-pink-400/30 rounded-full blur-3xl animate-pulse delay-1000"></div>
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-br from-indigo-400/20 to-blue-400/20 rounded-full blur-3xl animate-pulse delay-2000"></div>
+              <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gradient-to-br from-[#00FF88]/30 to-[#00E676]/30 rounded-full blur-3xl animate-pulse"></div>
+              <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-gradient-to-br from-[#00E676]/30 to-[#00A896]/30 rounded-full blur-3xl animate-pulse delay-1000"></div>
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-br from-[#00A896]/20 to-[#008080]/20 rounded-full blur-3xl animate-pulse delay-2000"></div>
             </div>
           </div>
           <div className="container mx-auto px-4 md:px-6 relative z-10 pt-20">
             <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
               <div className="lg:w-3/5 text-center lg:text-left">
-                <div className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-100 to-purple-100 dark:from-blue-950/50 dark:to-purple-950/50 border border-blue-200 dark:border-blue-800/50 rounded-full px-4 py-2 text-sm font-medium text-blue-700 dark:text-blue-300 mb-6 md:mb-8">
+                <div className="inline-flex items-center gap-2 bg-gradient-to-r from-[#E8F8F5] to-[#D4F1E8] dark:from-[#00E676]/20 dark:to-[#00A896]/20 border border-[#00E676]/30 dark:border-[#00E676]/30 rounded-full px-4 py-2 text-sm font-medium text-[#00C853] dark:text-[#00E676] mb-6 md:mb-8">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="24"
@@ -166,7 +166,7 @@ const Home: React.FC = () => {
                 </div>
                 <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 md:mb-6 leading-tight">
                   <div className="mb-3">Welcome to DeFi</div>
-                  <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
+                  <span className="bg-gradient-to-r from-[#00FF88] via-[#00E676] to-[#00A896] bg-clip-text text-transparent">
                     Luminex Defi Finance
                   </span>
                 </h1>
@@ -178,7 +178,7 @@ const Home: React.FC = () => {
                   <Link href="/swap">
                     <button
                       type="button"
-                      className="group relative inline-flex items-center justify-center gap-2 px-6 md:px-8 py-3 md:py-4 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 rounded-xl md:rounded-2xl font-semibold transition-all duration-300 text-white shadow-xl hover:shadow-2xl transform hover:scale-105 w-fit mx-auto sm:mx-0"
+                      className="group relative inline-flex items-center justify-center gap-2 px-6 md:px-8 py-3 md:py-4 bg-gradient-to-r from-[#00FF88] to-[#00E676] hover:from-[#00E676] hover:to-[#00C853] rounded-xl md:rounded-2xl font-semibold transition-all duration-300 text-white shadow-xl hover:shadow-2xl transform hover:scale-105 w-fit mx-auto sm:mx-0"
                     >
                       <span className="relative z-10 flex items-center justify-center gap-2">
                         Trade Now
@@ -198,7 +198,7 @@ const Home: React.FC = () => {
                           <path d="m12 5 7 7-7 7"></path>
                         </svg>
                       </span>
-                      <div className="absolute inset-0 bg-gradient-to-r from-blue-700 to-purple-700 rounded-xl md:rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                      <div className="absolute inset-0 bg-gradient-to-r from-[#00E676] to-[#00C853] rounded-xl md:rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     </button>
                   </Link>
                 </div>
@@ -261,8 +261,8 @@ const Home: React.FC = () => {
               </div>
               <div className="lg:w-2/5 w-full">
                 <div className="relative backdrop-blur-xl rounded-2xl p-4 md:p-6 lg:p-8 shadow-2xl border bg-zinc-900/50 border-zinc-700">
-                  <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-blue-500/20 to-purple-500/20 rounded-full blur-xl"></div>
-                  <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-full blur-xl"></div>
+                  <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-[#00FF88]/20 to-[#00E676]/20 rounded-full blur-xl"></div>
+                  <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-gradient-to-br from-[#00E676]/20 to-[#00A896]/20 rounded-full blur-xl"></div>
                   <div className="relative z-10">
                     <div className="space-y-3 md:space-y-1">
                       {/* Header */}
@@ -562,7 +562,7 @@ const Home: React.FC = () => {
                 </div>
                 <div className="text-4xl md:text-5xl font-bold mb-6">
                   Reliable
-                  <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
+                  <span className="bg-gradient-to-r from-[#00FF88] via-[#00E676] to-[#00A896] bg-clip-text text-transparent">
                     {" "}
                     Trading Platform
                   </span>
@@ -573,7 +573,7 @@ const Home: React.FC = () => {
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
                   <div className="flex items-center gap-4 p-4 rounded-xl backdrop-blur-sm border bg-zinc-800/30 border-zinc-700">
-                    <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-blue-500 to-purple-500 flex items-center justify-center">
+                    <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-[#00FF88] to-[#00E676] flex items-center justify-center">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="24"
@@ -600,7 +600,7 @@ const Home: React.FC = () => {
                     </div>
                   </div>
                   <div className="flex items-center gap-4 p-4 rounded-xl backdrop-blur-sm border bg-zinc-800/30 border-zinc-700">
-                    <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-blue-500 to-purple-500 flex items-center justify-center">
+                    <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-[#00FF88] to-[#00E676] flex items-center justify-center">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="24"
@@ -626,7 +626,7 @@ const Home: React.FC = () => {
                     </div>
                   </div>
                   <div className="flex items-center gap-4 p-4 rounded-xl backdrop-blur-sm border bg-zinc-800/30 border-zinc-700">
-                    <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-blue-500 to-purple-500 flex items-center justify-center">
+                    <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-[#00FF88] to-[#00E676] flex items-center justify-center">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="24"
@@ -650,7 +650,7 @@ const Home: React.FC = () => {
                     </div>
                   </div>
                   <div className="flex items-center gap-4 p-4 rounded-xl backdrop-blur-sm border bg-zinc-800/30 border-zinc-700">
-                    <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-blue-500 to-purple-500 flex items-center justify-center">
+                    <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-[#00FF88] to-[#00E676] flex items-center justify-center">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="24"
@@ -676,7 +676,7 @@ const Home: React.FC = () => {
               </div>
               <div className="relative">
                 <div className="relative backdrop-blur-xl rounded-3xl p-8 border shadow-2xl bg-zinc-900/50 border-zinc-700">
-                  <div className="absolute -top-4 -right-4 w-32 h-32 bg-gradient-to-br from-blue-500/20 to-purple-500/20 rounded-full blur-2xl"></div>
+                  <div className="absolute -top-4 -right-4 w-32 h-32 bg-gradient-to-br from-[#00FF88]/20 to-[#00E676]/20 rounded-full blur-2xl"></div>
                   <div className="relative z-10">
                     <h3 className="text-2xl font-bold mb-6">
                       platform_features
@@ -842,11 +842,11 @@ const Home: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="group relative backdrop-blur-sm rounded-2xl p-8 border transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl bg-zinc-900/30 border-zinc-700 hover:border-zinc-600/70">
                 <div className="absolute inset-0 rounded-2xl overflow-hidden">
-                  <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-full blur-xl group-hover:from-blue-500/20 group-hover:to-purple-500/20 transition-all duration-500"></div>
+                  <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-[#00FF88]/10 to-[#00E676]/10 rounded-full blur-xl group-hover:from-[#00FF88]/20 group-hover:to-[#00E676]/20 transition-all duration-500"></div>
                 </div>
                 <div className="relative z-10">
                   <div className="flex items-center gap-4 mb-6">
-                    <div className="w-16 h-16 rounded-full flex items-center justify-center text-white bg-gradient-to-r transition-all duration-300 group-hover:scale-110 from-blue-500 to-cyan-500">
+                    <div className="w-16 h-16 rounded-full flex items-center justify-center text-white bg-gradient-to-r transition-all duration-300 group-hover:scale-110 from-[#00FF88] to-[#00E676]">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="24"
@@ -879,11 +879,11 @@ const Home: React.FC = () => {
               </div>
               <div className="group relative backdrop-blur-sm rounded-2xl p-8 border transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl bg-zinc-900/30 border-zinc-700 hover:border-zinc-600/70">
                 <div className="absolute inset-0 rounded-2xl overflow-hidden">
-                  <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-full blur-xl group-hover:from-blue-500/20 group-hover:to-purple-500/20 transition-all duration-500"></div>
+                  <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-[#00FF88]/10 to-[#00E676]/10 rounded-full blur-xl group-hover:from-[#00FF88]/20 group-hover:to-[#00E676]/20 transition-all duration-500"></div>
                 </div>
                 <div className="relative z-10">
                   <div className="flex items-center gap-4 mb-6">
-                    <div className="w-16 h-16 rounded-full flex items-center justify-center text-white bg-gradient-to-r transition-all duration-300 group-hover:scale-110 from-purple-500 to-pink-500">
+                    <div className="w-16 h-16 rounded-full flex items-center justify-center text-white bg-gradient-to-r transition-all duration-300 group-hover:scale-110 from-[#00E676] to-[#00A896]">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="24"
@@ -913,7 +913,7 @@ const Home: React.FC = () => {
               </div>
               <div className="group relative backdrop-blur-sm rounded-2xl p-8 border transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl bg-zinc-900/30 border-zinc-700 hover:border-zinc-600/70">
                 <div className="absolute inset-0 rounded-2xl overflow-hidden">
-                  <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-full blur-xl group-hover:from-blue-500/20 group-hover:to-purple-500/20 transition-all duration-500"></div>
+                  <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-[#00FF88]/10 to-[#00E676]/10 rounded-full blur-xl group-hover:from-[#00FF88]/20 group-hover:to-[#00E676]/20 transition-all duration-500"></div>
                 </div>
                 <div className="relative z-10">
                   <div className="flex items-center gap-4 mb-6">
@@ -954,8 +954,8 @@ const Home: React.FC = () => {
         </section>
         <section className="py-16 md:py-24 lg:py-32 relative overflow-hidden">
           <div className="absolute inset-0">
-            <div className="absolute top-0 left-1/4 w-96 h-96 bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-full blur-3xl"></div>
-            <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-gradient-to-br from-purple-500/10 to-pink-500/10 rounded-full blur-3xl"></div>
+            <div className="absolute top-0 left-1/4 w-96 h-96 bg-gradient-to-br from-[#00FF88]/10 to-[#00E676]/10 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-gradient-to-br from-[#00E676]/10 to-[#00A896]/10 rounded-full blur-3xl"></div>
             <div className="absolute inset-0 bg-gradient-to-br from-zinc-900/50 via-transparent to-zinc-900/50"></div>
           </div>
           <div className="container mx-auto px-4 md:px-6 relative z-10">
@@ -999,7 +999,7 @@ const Home: React.FC = () => {
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-10">
                   <div className="text-center">
-                    <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center mx-auto mb-3">
+                    <div className="w-12 h-12 bg-gradient-to-br from-[#00FF88] to-[#00E676] rounded-xl flex items-center justify-center mx-auto mb-3">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="24"
@@ -1019,7 +1019,7 @@ const Home: React.FC = () => {
                     <p className="text-sm text-zinc-400">Bank-level security</p>
                   </div>
                   <div className="text-center">
-                    <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center mx-auto mb-3">
+                    <div className="w-12 h-12 bg-gradient-to-br from-[#00FF88] to-[#00E676] rounded-xl flex items-center justify-center mx-auto mb-3">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="24"
@@ -1041,7 +1041,7 @@ const Home: React.FC = () => {
                     </p>
                   </div>
                   <div className="text-center">
-                    <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center mx-auto mb-3">
+                    <div className="w-12 h-12 bg-gradient-to-br from-[#00FF88] to-[#00E676] rounded-xl flex items-center justify-center mx-auto mb-3">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="24"
@@ -1066,7 +1066,7 @@ const Home: React.FC = () => {
               <div className="order-1 lg:order-2 flex justify-center">
                 <div className="relative">
                   <div className="relative w-80 h-[600px] bg-gradient-to-br from-gray-900 to-black rounded-[3rem] p-4 shadow-2xl">
-                    <div className="w-full h-full bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-600 rounded-[2.5rem] overflow-hidden relative">
+                    <div className="w-full h-full bg-gradient-to-br from-[#00FF88] via-[#00E676] to-[#00A896] rounded-[2.5rem] overflow-hidden relative">
                       <div className="absolute top-0 left-0 right-0 h-12 bg-black/20 flex items-center justify-between px-6 text-white text-sm">
                         <span>9:41</span>
                         <div className="flex items-center gap-1">
@@ -1170,7 +1170,7 @@ const Home: React.FC = () => {
           </div>
         </section>
         <section className="py-16 md:py-24 lg:py-32 relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-[#00FF88] via-[#00E676] to-[#00A896]"></div>
           <div className="absolute inset-0 bg-black/20"></div>
           <div className="container mx-auto px-4 md:px-6 relative z-10 text-center text-white">
             <div className="">
@@ -1205,7 +1205,7 @@ const Home: React.FC = () => {
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Link href="/swap">
                   <a
-                    className="group px-8 py-4 bg-white text-blue-600 hover:bg-gray-100 rounded-2xl font-semibold transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:scale-105 flex items-center gap-2"
+                    className="group px-8 py-4 bg-white text-[#00E676] hover:bg-gray-100 rounded-2xl font-semibold transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:scale-105 flex items-center gap-2"
                     href="javascript:void(0)"
                   >
                     Trade Now
@@ -1270,10 +1270,10 @@ const Home: React.FC = () => {
         </section>
       </div>
       <footer className="relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-zinc-950 via-blue-950/30 to-purple-950/30"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-zinc-950 via-[#00E676]/10 to-[#00A896]/10"></div>
         <div className="absolute inset-0">
-          <div className="absolute top-0 left-1/4 w-96 h-96 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 rounded-full blur-3xl animate-pulse"></div>
-          <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-gradient-to-br from-purple-500/10 to-pink-500/10 rounded-full blur-3xl animate-pulse delay-1000"></div>
+          <div className="absolute top-0 left-1/4 w-96 h-96 bg-gradient-to-br from-[#00FF88]/10 to-[#00E676]/10 rounded-full blur-3xl animate-pulse"></div>
+          <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-gradient-to-br from-[#00E676]/10 to-[#00A896]/10 rounded-full blur-3xl animate-pulse delay-1000"></div>
         </div>
         <div className="relative z-10">
           <div className="container mx-auto px-4 md:px-6 py-16 md:py-20">

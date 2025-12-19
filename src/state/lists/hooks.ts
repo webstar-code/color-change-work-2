@@ -1,5 +1,5 @@
 import { ChainId } from '@pancakeswap/sdk'
-import { TokenList } from '@uniswap/token-lists'
+// import { TokenList } from '@uniswap/token-lists'
 import { useMemo } from 'react'
 import uniqBy from 'lodash/uniqBy'
 import groupBy from 'lodash/groupBy'

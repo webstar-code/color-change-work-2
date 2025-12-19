@@ -1,7 +1,6 @@
 /* eslint-disable no-continue */
 /* eslint-disable no-await-in-loop */
-import { TokenList } from '@uniswap/token-lists'
-import schema from '@uniswap/token-lists/src/tokenlist.schema.json'
+// import { TokenList, schema } from '@uniswap/token-lists'
 import Ajv from 'ajv'
 import uriToHttp from './uriToHttp'
 

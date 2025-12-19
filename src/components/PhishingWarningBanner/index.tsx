@@ -10,10 +10,10 @@ const Container = styled(Flex)`
   padding: 12px;
   align-items: center;
   background: linear-gradient(0deg, rgba(39, 38, 44, 0.4), rgba(39, 38, 44, 0.4)),
-  linear-gradient(180deg, #f1b90a 0%, #f1b90a 100%);
+  linear-gradient(180deg, #00E676 0%, #00E676 100%);
   ${({ theme }) => theme.mediaQueries.md} {
     padding: 0px;
-    background: linear-gradient(180deg, #f1b90a 0%, #f1b90a 100%)
+    background: linear-gradient(180deg, #00E676 0%, #00E676 100%)
   }
 `
 
