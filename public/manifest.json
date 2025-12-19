@@ -1,0 +1,23 @@
+{
+  "short_name": "Luminex Defi Finance",
+  "name": "Luminex Defi Finance",
+  "description": "All in one decentralized exchange for leveraging funds swap, add pools, earn, and build your project on the Binance chain.",
+  "homepage_url": "https://example.com/",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f1b90a",
+  "background_color": "#ffffff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "16x16"
+    },
+    {
+      "src": "logo.png",
+      "type": "image/png",
+      "sizes": "256x256"
+    }
+  ]
+}

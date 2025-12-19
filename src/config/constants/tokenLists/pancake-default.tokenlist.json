@@ -1,0 +1,297 @@
+{
+  "name": "Uniswap Default List",
+  "timestamp": "2021-01-21T23:57:10.982Z",
+  "version": {
+    "major": 2,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "ipfs://QmNa8mQkrNKp1WEEeGjFezDmDeodkWRevGFN8JCV7b4Xir",
+  "keywords": [
+    "uniswap",
+    "default"
+  ],
+  "tokens": [
+    {
+      "name": "Luminex Defi Finance",
+      "symbol": "LFUSD",
+      "address": "0xC54BB6f4e1cf56688eb59a5d9926128e72c50Bb8",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://alchemy.mypinata.cloud/ipfs/bafkreifyvaxl6fjwvrlhwon7znckuxhyfridxkmcrtf5tqz54foqimxvw4"
+    },
+    {
+      "name": "Binance-Peg USD Coin",
+      "symbol": "USDC",
+      "address": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/centre-usdc_28.png"
+    },
+    {
+      "name": "WBNB Token",
+      "symbol": "WBNB",
+      "address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c.png"
+    },
+    {
+      "name": "Binance Pegged USDT",
+      "symbol": "USDT",
+      "address": "0x55d398326f99059fF775485246999027B3197955",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0x55d398326f99059fF775485246999027B3197955.png"
+    },
+    {
+      "name": "BTCB Token",
+      "symbol": "BTCB",
+      "address": "0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/btcb_32.png"
+    },
+    {
+      "name": "PancakeSwap Token",
+      "symbol": "CAKE",
+      "address": "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82.png"
+    },
+    {
+      "name": "SHIBA INU Token",
+      "symbol": "SHIB",
+      "address": "0x2859e4544C4bB03966803b044A93563Bd2D0DD4D",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0x2859e4544C4bB03966803b044A93563Bd2D0DD4D.png"
+    },
+    {
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "address": "0x25d887Ce7a35172C62FeBFD67a1856F20FaEbB00",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0x25d887Ce7a35172C62FeBFD67a1856F20FaEbB00.png"
+    },
+    {
+      "name": "Dai Token",
+      "symbol": "DAI",
+      "address": "0x1AF3F329e8BE154074D8769D1FFa4eE058B1DBc3",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0x1AF3F329e8BE154074D8769D1FFa4eE058B1DBc3.png"
+    },
+    {
+      "name": "FLOKI",
+      "symbol": "FLOKI",
+      "address": "0xfb5B838b6cfEEdC2873aB27866079AC55363D37E",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/floki_32.png"
+    },
+    {
+      "name": "Baby Doge Coin",
+      "symbol": "BabyDoge",
+      "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0xc748673057861a797275CD8A068AbB95A902e8de.png"
+    },
+    {
+      "name": "Dogecoin Token",
+      "symbol": "DOGE",
+      "address": "0xbA2aE424d960c26247Dd6c32edC70B295c744C43",
+      "chainId": 56,
+      "decimals": 8,
+      "logoURI": "https://bscscan.com/token/images/dogecoin_32.png"
+    },
+    {
+      "name": "Solv",
+      "symbol": "SOLV",
+      "address": "0xabE8E5CabE24Cb36df9540088fD7cE1175b9bc52",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/solvfin_32.png"
+    },
+    {
+      "name": "TokenPocket Token",
+      "symbol": "TPT",
+      "address": "0xECa41281c24451168a37211F0bc2b8645AF45092",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/tokenpocket_32.svg"
+    },
+    {
+      "name": "Catcoin",
+      "symbol": "CAT",
+      "address": "0x59F4F336Bf3D0C49dBfbA4A74eBD2a6aCE40539A",
+      "chainId": 56,
+      "decimals": 9,
+      "logoURI": "https://bscscan.com/token/images/catcoin2_32.png?=098"
+    },
+    {
+      "name": "BridgeAI",
+      "symbol": "BRG",
+      "address": "0xAc45475ABE6F9516e233a824aA013933B61bbB5C",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/bridgeai_64.png"
+    },
+    {
+      "name": "Binance-Peg Ethereum",
+      "symbol": "ETH",
+      "address": "0x2170Ed0880ac9A755fd29B2688956BD959F933F8",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/ether_32.png"
+    },
+    {
+      "name": "Binance-Peg XRP",
+      "symbol": "XRP",
+      "address": "0x1D2F0da169ceB9fC7B3144628dB156f3F6c60dBE",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/xrp_32.png"
+    },
+    {
+      "name": "TRON",
+      "symbol": "TRX",
+      "address": "0xCE7de646e7208a4Ef112cb6ed5038FA6cC6b12e3",
+      "chainId": 56,
+      "decimals": 6,
+      "logoURI": "https://bscscan.com/token/images/tronnetwork_32.png"
+    },
+    {
+      "name": "Binance-Peg Cardano",
+      "symbol": "ADA",
+      "address": "0x3EE2200Efb3400fAbB9AacF31297cBdD1d435D47",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/cardano_32.png"
+    },
+    {
+      "name": "ChainLink",
+      "symbol": "LINK",
+      "address": "0xF8A0BF9cF54Bb92F17374d9e9A321E6a111a51bD",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/chainlink_32.png?v=2"
+    },
+    {
+      "name": "Avalanche",
+      "symbol": "AVAX",
+      "address": "0x1CE0c2827e2eF14D5C4f29a091d735A204794041",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/avax_32.png"
+    },
+    {
+      "name": "Litecoin",
+      "symbol": "LTC",
+      "address": "0x4338665CBB7B2485A8855A139b75D5e34AB0DB94",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/litecoin_32.png"
+    },
+    {
+      "name": "TON Coin",
+      "symbol": "TONCOIN",
+      "address": "0x76A797A59Ba2C17726896976B7B3747BfD1d220f",
+      "chainId": 56,
+      "decimals": 9,
+      "logoURI": "https://bscscan.com/token/images/toncoin_32.png"
+    },
+    {
+      "name": "Polkadot",
+      "symbol": "DOT",
+      "address": "0x8d010bf9C26881788b4e6bf5Fd1bdC358c8F90b8",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/polytope_32.svg"
+    },
+    {
+      "name": "Uniswap",
+      "symbol": "UNI",
+      "address": "0xBf5140A22578168FD562DCcF235E5D43A02ce9B1",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/uniswap_32.png"
+    },
+    {
+      "name": "Ethereum Classic",
+      "symbol": "ETC",
+      "address": "0x3d6545b08693daE087E957cb1180ee38B9e3c25E",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/ethclassic_32.png?v=1"
+    },
+    {
+      "name": "Near Protocol",
+      "symbol": "NEAR",
+      "address": "0x1Fa4a73a3F0133f0025378af00236f3aBDEE5D63",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/near_32.png"
+    },
+    {
+      "name": "Arbitrum",
+      "symbol": "ARB",
+      "address": "0xa050FFb3eEb8200eEB7F61ce34FF644420FD3522",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/arbitrum_64.svg"
+    },
+    {
+      "name": "Trust Wallet",
+      "symbol": "TWT",
+      "address": "0x4B0F1812e5Df2A09796481Ff14017e6005508003",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://bscscan.com/token/images/trust_32b.png?v=1"
+    },
+    {
+      "name": "USD DAN",
+      "symbol": "USDD",
+      "address": "0xb8230aebDc7c25aeff5f57967Cf23f92EA1C3eed",
+      "chainId": 97,
+      "decimals": 18,
+      "logoURI": "https://alchemy.mypinata.cloud/ipfs/bafybeievbxb2dewxk3gfr26tgjwk2gterdtlgiwjc23qih23xmv3bwfowa"
+    },
+    {
+      "name": "LUCKYINVEST",
+      "symbol": "LUC",
+      "address": "0xcC87f415d4C3f9dA9a2Ba1420da6073953d4035c",
+      "chainId": 97,
+      "decimals": 18,
+      "logoURI": "https://alchemy.mypinata.cloud/ipfs/QmQoL9aWpGPjriXAeZZeBeZMrpMeyUFQ1opLuMYD1sbxRa"
+    },
+    {
+      "name": "WBNB Token",
+      "symbol": "WBNB",
+      "address": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd",
+      "chainId": 97,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/symbol/bnb.png"
+    },
+    {
+      "name": "Tether USD",
+      "symbol": "USDT",
+      "address": "0xC28112C2EC55aE1F15b78b51FC101b80eD1d529E",
+      "chainId": 97,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0x55d398326f99059fF775485246999027B3197955.png"
+    },
+    {
+      "name": "DANNY",
+      "symbol": "DAN",
+      "address": "0xd7fC6e8f6fa3Ed26de65C053978a327f599B151c",
+      "chainId": 97,
+      "decimals": 18,
+      "logoURI": "https://alchemy.mypinata.cloud/ipfs/QmTRCjhv9NZskrLDDFnR5U8d6fskR1zSqJDawQeSgqjN3T"
+    }
+  ]
+}
